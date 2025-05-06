@@ -1,22 +1,42 @@
-# Pola Dasar
+0. [[Prime Unit Identity|Home|]]
+0. [[Addition Zones (0-18)|1|]]
+0. [[True Prime Pairs|2|]]
+0. [[Primes Platform|3|]]
+0. [[Pairwise Scenario|5|]]
+0. [[Power of Magnitude|7|]]
+0. [[The Pairwise Disjoint|11|]]
+0. [[The Prime Recycling ζ(s)|13|]]
+0. [[Implementation in Physics|17|]]
+0. [[Multiplication Zones (18-30)|18|]]
+0. [[Symmetrical Breaking (spin 8)|19|]]
+0. [[The Angular Momentum (spin 9)|20|]]
+0. [[Entrypoint of Momentum (spin 10)|21|]]
+0. [[The Mapping of Spacetime (spin 11)|22|]]
+0. [[Similar Order of Magnitude (spin 12)|23|]]
+0. [[Searching for The Graviton (spin 13)|24|]]
+0. [[Elementary Retracements (spin 14)|25|]]
+0. [[Recycling of Momentum (spin 15)|26|]]
+0. [[Exchange Entrypoint (spin 16)|27|]]
+0. [[The Mapping Order (spin 17)|28|]]
+0. [[Magnitude Order (spin 18)|29|]]
+0. [[Exponentiation Zones (30-36)|30|]]
+0. [[Electrodynamics (maps)|31|]]
+0. [[Quantum Gravity (feed)|32|]]
+0. [[Chromodynamics (lexer)|33|]]
+0. [[Electroweak Theory (parser)|34|]]
+0. [[Grand Unified Theory (syntax)|35|]]
+0. [[Identition Zones (36-102)|36|]]
+0. [[Theory of Everything (span 12)|37|]]
+0. [[Everything is Connected (span 11)|39|]]
+0. [[Truncated Perturbation (span 10)|40|]]
+0. [[Quadratic Polynomials (span 9)|42|]]
+0. [[Fundamental Forces (span 8)|44|]]
+0. [[Elementary Particles (span 7)|48|]]
+0. [[Basic Transformation (span 6)|50|]]
+0. [[Hidden Dimensions (span 5)|54|]]
+0. [[Parallel Universes (span 4)|56|]]
+0. [[Vibrating Strings (span 3)|60|]]
+0. [[Series Expansion (span 2)|66|]]
+0. [[Wormhole Theory (span 1)|68|]]
 
-You are on the **[[wiki|#]]** of our **repo**
-
-[![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
-
-## [Mapping](Mapping#penelusuran)
-* [Site](https://chetabahana.github.io)
-* [Main](https://marketleader.github.io/)
-* [Project](https://github.com/MarketLeader)
-* [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
-* [Pola Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
-* [Bagan Kerja](https://github.com/MarketLeader/bagan/wiki)
-* [Field Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
-* [Cloud Site API](https://github.com/MarketLeader/Cloud-Site-API/wiki)
-* [Google Ads API](https://github.com/MarketLeader/Google-Ads-API/wiki)
-* [Cloud Tasks API](https://github.com/MarketLeader/Cloud-Tasks-API/wiki)
-* [Google Trends API](https://github.com/MarketLeader/Google-Trends-API/wiki)
-* [Basis Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
-
-### [[Daftar Isi|https://github.com/chetabahana/chetabahana.github.io/wiki/7#Pola]] ![Chetabahana Project](https://avatars1.githubusercontent.com/u/36441664?f=1&v=3&s=20)
-* [[Beranda|Home]]
+0. (total pages)
