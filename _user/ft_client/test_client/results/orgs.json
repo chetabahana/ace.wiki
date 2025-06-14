@@ -49,6 +49,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "Chetabahana",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -273,7 +282,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 69664,
+    "disk_usage": 69833,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -289,6 +298,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -393,7 +411,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 145139,
+    "disk_usage": 145475,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -409,6 +427,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -529,6 +556,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -649,6 +685,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -753,7 +798,7 @@
     "total_private_repos": 15,
     "owned_private_repos": 14,
     "private_gists": 0,
-    "disk_usage": 380244,
+    "disk_usage": 380419,
     "collaborators": 2,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "none",
@@ -769,6 +814,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": false,
+    "members_can_delete_repositories": false,
+    "members_can_change_repo_visibility": false,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": true,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": false,
+    "members_can_create_teams": false,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "Chetabahana",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -889,6 +943,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -993,7 +1056,7 @@
     "total_private_repos": 0,
     "owned_private_repos": 0,
     "private_gists": 0,
-    "disk_usage": 111563,
+    "disk_usage": 111744,
     "collaborators": 0,
     "billing_email": "admin@eq19.com",
     "default_repository_permission": "read",
@@ -1009,6 +1072,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -1129,6 +1201,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -1249,6 +1330,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -1369,6 +1459,15 @@
     "deploy_keys_enabled_for_repositories": false,
     "members_can_create_public_pages": true,
     "members_can_create_private_pages": true,
+    "members_can_delete_repositories": true,
+    "members_can_change_repo_visibility": true,
+    "members_can_invite_outside_collaborators": true,
+    "members_can_delete_issues": false,
+    "display_commenter_full_name_setting_enabled": false,
+    "readers_can_create_discussions": true,
+    "members_can_create_teams": true,
+    "members_can_view_dependency_insights": true,
+    "default_repository_branch": "main",
     "plan": {
       "name": "free",
       "space": 976562499,
@@ -1547,7 +1646,270 @@
       },
       {
         "name": "nthmc",
-        "spin": "166 green_4"
+        "spin": "166 green_4",
+        "span": {
+          "buy": {
+            "period": {
+              "type": "IntParameter",
+              "low": 5,
+              "high": 50,
+              "default": 14,
+              "optimize": false
+            },
+            "smoothD": {
+              "type": "IntParameter",
+              "low": 2,
+              "high": 5,
+              "default": 3,
+              "optimize": false
+            },
+            "smoothK": {
+              "type": "IntParameter",
+              "low": 2,
+              "high": 5,
+              "default": 3,
+              "optimize": false
+            },
+            "buy_rsi": {
+              "type": "IntParameter",
+              "low": 10,
+              "high": 45,
+              "default": 25,
+              "optimize": false
+            },
+            "buy_stoch_osc": {
+              "type": "IntParameter",
+              "low": 0,
+              "high": 30,
+              "default": 10,
+              "optimize": false
+            },
+            "buy_swing_period": {
+              "type": "IntParameter",
+              "low": 30,
+              "high": 100,
+              "default": 50,
+              "optimize": false
+            },
+            "buy_slow_ema": {
+              "type": "CategoricalParameter",
+              "choices": [
+                "34",
+                "55",
+                "89",
+                "144"
+              ],
+              "default": 34,
+              "optimize": false
+            },
+            "buy_fast_dema": {
+              "type": "CategoricalParameter",
+              "choices": [
+                "5",
+                "8",
+                "13",
+                "21"
+              ],
+              "default": 13,
+              "optimize": false
+            },
+            "buy_fib_level": {
+              "type": "CategoricalParameter",
+              "choices": [
+                "0.236",
+                "0.382",
+                "0.618",
+                "0.786"
+              ],
+              "default": "0.618",
+              "optimize": false
+            },
+            "buy_additional_indicator": {
+              "type": "CategoricalParameter",
+              "default": "NONE",
+              "optimize": true
+            }
+          },
+          "sell": {
+            "sell_rsi": {
+              "type": "IntParameter",
+              "low": 70,
+              "high": 100,
+              "default": 89,
+              "optimize": false
+            },
+            "sell_stoch_osc": {
+              "type": "IntParameter",
+              "low": 70,
+              "high": 100,
+              "default": 77,
+              "optimize": false
+            },
+            "sell_rsi_threshold": {
+              "type": "IntParameter",
+              "low": 60,
+              "high": 80,
+              "default": 75,
+              "optimize": false
+            },
+            "sell_fib_level": {
+              "type": "CategoricalParameter",
+              "choices": [
+                "0.236",
+                "0.382",
+                "0.618",
+                "0.786"
+              ],
+              "default": "0.786",
+              "optimize": false
+            },
+            "sell_additional_indicator": {
+              "type": "CategoricalParameter",
+              "default": "NONE",
+              "optimize": true
+            }
+          },
+          "protection": {
+            "cooldown_lookback": {
+              "type": "IntParameter",
+              "low": 2,
+              "high": 48,
+              "default": 30,
+              "optimize": true
+            },
+            "low_profit_trade_limit": {
+              "type": "IntParameter",
+              "low": 2,
+              "high": 10,
+              "default": 9,
+              "optimize": true
+            },
+            "max_drawdown_trade_limit": {
+              "type": "IntParameter",
+              "low": 2,
+              "high": 10,
+              "default": 3,
+              "optimize": true
+            },
+            "stop_duration": {
+              "type": "IntParameter",
+              "low": 12,
+              "high": 200,
+              "default": 43,
+              "optimize": true
+            },
+            "trade_limit": {
+              "type": "IntParameter",
+              "low": 2,
+              "high": 10,
+              "default": 5,
+              "optimize": true
+            },
+            "use_low_profit": {
+              "type": "BooleanParameter",
+              "default": false,
+              "optimize": true
+            },
+            "use_max_drawdown_protection": {
+              "type": "BooleanParameter",
+              "default": false,
+              "optimize": true
+            },
+            "use_stop_protection": {
+              "type": "BooleanParameter",
+              "default": true,
+              "optimize": true
+            }
+          },
+          "roi": {
+            "roi_t1": {
+              "type": "IntParameter",
+              "low": 50,
+              "high": 600,
+              "default": 115,
+              "optimize": true
+            },
+            "roi_t2": {
+              "type": "IntParameter",
+              "low": 30,
+              "high": 300,
+              "default": 280,
+              "optimize": true
+            },
+            "roi_t3": {
+              "type": "IntParameter",
+              "low": 10,
+              "high": 200,
+              "default": 507,
+              "optimize": true
+            },
+            "roi_p1": {
+              "type": "DecimalParameter",
+              "low": 0.01,
+              "high": 0.2,
+              "default": 0.298,
+              "decimals": 3,
+              "optimize": true
+            },
+            "roi_p2": {
+              "type": "DecimalParameter",
+              "low": 0.01,
+              "high": 0.1,
+              "default": 0.144,
+              "decimals": 3,
+              "optimize": true
+            },
+            "roi_p3": {
+              "type": "DecimalParameter",
+              "low": 0.01,
+              "high": 0.05,
+              "default": 0.055,
+              "decimals": 3,
+              "optimize": true
+            }
+          },
+          "stoploss": {
+            "atr_stoploss_multiplier": {
+              "type": "DecimalParameter",
+              "low": 1,
+              "high": 3,
+              "default": 1.5,
+              "optimize": true
+            }
+          },
+          "trailing": {
+            "trailing_stop_positive": {
+              "type": "DecimalParameter",
+              "low": 0.01,
+              "high": 0.5,
+              "default": 0.236,
+              "decimals": 3,
+              "optimize": true
+            },
+            "trailing_stop_positive_offset": {
+              "type": "DecimalParameter",
+              "low": 0.5,
+              "high": 1.0,
+              "default": 0.786,
+              "decimals": 3,
+              "optimize": true
+            },
+            "trailing_only_offset_is_reached": {
+              "type": "BooleanParameter",
+              "default": true,
+              "optimize": true
+            }
+          },
+          "trades": {
+            "max_open_trades": {
+              "type": "IntParameter",
+              "low": 70,
+              "high": 100,
+              "default": 100,
+              "optimize": true
+            }
+          }
+        }
       },
       {
         "name": "spectral",
